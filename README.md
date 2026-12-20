@@ -138,6 +138,23 @@ esptool --chip esp32 --baud 460800 write-flash --flash-mode dio \
 
 ---
 
+## 3D-Printable Under-Monitor Desk Stand (`case/`)
+
+A custom, **zero-support** 2-piece angled desk stand sized for the **Heemol / ESP32-2432S028R (2.8" 2-USB CYD)** is included in [`case/`](case/):
+
+![Under-Monitor Desk Stand 4-View Preview](case/preview_4view.png)
+
+- **Ergonomic Under-Monitor Profile:** `93.9 × 68.0 × 52.1 mm` (~5.2 cm tall) with a **`58°` screen pitch** (`32°` reclined) so it sits right below your monitor at a comfortable glance angle.
+- **No-Tip Weighted Footprint:** Deep `68 mm` base with **4× Ø10 mm recessed rubber-foot pockets** so tapping the resistive touchscreen won't slide or tip the stand.
+- **Complete Port & Cooling Access:** Chamfered front bezel (`59.6 × 44.4 mm`), 4× M3 PCB standoffs on the exact `78 × 42 mm` hole grid, right-side USB-C + Micro-USB + MicroSD cutout, rear cable exit tunnel, and a vented backplate that also lets the onboard RGB status LED cast a subtle ambient glow behind the stand.
+- **Files:**
+  - [`case/bambu_cyd_stand_shell.stl`](case/bambu_cyd_stand_shell.stl) — Main body (pre-oriented flat on front bezel for textured PEI finish, **no supports**)
+  - [`case/bambu_cyd_stand_backplate.stl`](case/bambu_cyd_stand_backplate.stl) — Vented rear cover (**no supports**)
+  - [`case/bambu_cyd_desk_stand.scad`](case/bambu_cyd_desk_stand.scad) — Fully parametric OpenSCAD source (adjust `tilt_angle`, `boss_id` for M3 heat-set inserts, etc.)
+- **Recommended Bambu Studio Settings:** `0.20 mm` layer height, `3` wall loops, `15%` gyroid infill, **Supports: OFF**, PLA/PETG (~35 g total). Hardware: 4× M3×6/8 screws (PCB) + 2× M3×8 countersunk screws (backplate).
+
+---
+
 ## Project Structure
 
 ```text
