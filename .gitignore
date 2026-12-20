@@ -1,0 +1,24 @@
+# Build outputs & firmware binaries
+build/
+.pio/
+*.bin
+*.elf
+*.map
+*.hex
+*.o
+*.d
+
+# Local secrets (never commit WiFi passwords or Bambu Access Codes!)
+secrets.h
+**/secrets.h
+.env
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

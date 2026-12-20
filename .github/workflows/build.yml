@@ -1,0 +1,51 @@
+name: Build ESP32 Firmware
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - variant: st7789
+            extra_flags: ""
+          - variant: ili9341
+            extra_flags: "-DUSE_ILI9341_PANEL"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install arduino-cli
+        uses: arduino/setup-arduino-cli@v2
+
+      - name: Install ESP32 core (3.3.13) and libraries
+        run: |
+          arduino-cli config init --overwrite
+          arduino-cli config add board_manager.additional_urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32@3.3.13
+          arduino-cli lib install "LovyanGFX" "ArduinoJson"
+
+      - name: Compile BambuCYDMonitor (${{ matrix.variant }})
+        run: |
+          mkdir -p dist/${{ matrix.variant }}
+          arduino-cli compile \
+            --fqbn esp32:esp32:esp32:PartitionScheme=huge_app,FlashMode=dio \
+            --build-property "build.extra_flags=${{ matrix.extra_flags }}" \
+            --output-dir dist/${{ matrix.variant }} \
+            BambuCYDMonitor
+
+      - name: Upload firmware artifact (${{ matrix.variant }})
+        uses: actions/upload-artifact@v4
+        with:
+          name: BambuCYDMonitor-${{ matrix.variant }}
+          path: |
+            dist/${{ matrix.variant }}/*.bin
