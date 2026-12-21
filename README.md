@@ -140,19 +140,19 @@ esptool --chip esp32 --baud 460800 write-flash --flash-mode dio \
 
 ## 3D-Printable Under-Monitor Desk Stand (`case/`)
 
-A custom, **zero-support** 2-piece angled desk stand sized for the **Heemol / ESP32-2432S028R (2.8" 2-USB CYD)** is included in [`case/`](case/):
+A sculpted, **100% hardware-free & support-free** 2-piece angled desk console sized for the **Heemol / ESP32-2432S028R (2.8" 2-USB CYD)** is included in [`case/`](case/):
 
 ![Under-Monitor Desk Stand 4-View Preview](case/preview_4view.png)
 
-- **Ergonomic Under-Monitor Profile:** `98.0 × 72.0 × 60.1 mm` (~6.0 cm tall) with a **`58°` screen pitch** (`32°` reclined) so it sits right below your monitor at a comfortable downward glance angle.
-- **No-Tip Weighted Footprint:** Solid `4 mm` thick, `72 mm` deep desk base with **4× Ø10 mm recessed rubber-foot pockets** so tapping the resistive touchscreen won't slide or tip the stand.
-- **Truly Support-Free FDM Geometry:** Zero floating regions and all overhangs ≤ 45° — vertical cooling/RGB-LED ambient glow slots, 45° peaked rear cable arch, 45°-roofed right-side USB-C + Micro-USB + MicroSD cutout, teardrop side M3 locking screw holes, and vertical 90° M3 PCB standoffs on the flat front bezel.
+- **Zero Extra Parts Required:** **No screws, no heat-set inserts, no glue, and no rubber feet required.** Your CYD board drops onto 4 integrated printed alignment pins (`78 × 42 mm`), built-in internal backing ribs gently clamp the PCB against the standoffs, and the flush front bezel clicks into the sculpted body with 4 low-stress compliant snap latches (plus a discreet bottom fingernail pry-notch for easy opening).
+- **Sculpted Consumer-Grade Silhouette:** `99.5 × 70.0 × 60.6 mm` with smooth rounded corners (`R = 6 mm`), a crisp `45°` desk shadow-gap chamfer, a **100% flush recessed front faceplate**, minimalist vertical rear cooling/RGB-glow vents, a clean recessed right-side USB-C/Micro-USB/MicroSD port window, and a discreet rear desk cable arch.
+- **Ergonomic Under-Monitor Angle:** `58°` screen pitch (`32°` reclined) with a deep `70 mm` anti-tip base so tapping the touchscreen feels rock solid.
 - **Files (print the 2 print-ready STLs directly — no rotation or supports needed!):**
-  - [`case/bambu_cyd_front_bezel.stl`](case/bambu_cyd_front_bezel.stl) — **Part 1: Front Bezel** (prints flat face-down on `Z = 0` for a textured PEI front finish; holds the CYD PCB with 4× M3×6 screws)
-  - [`case/bambu_cyd_desk_base.stl`](case/bambu_cyd_desk_base.stl) — **Part 2: Angled Desk Base** (prints upright flat on its desk floor `Z = 0`; zero supports)
+  - [`case/bambu_cyd_front_bezel.stl`](case/bambu_cyd_front_bezel.stl) — **Part 1: Flush Front Bezel** (prints flat face-down on `Z = 0` for a textured PEI finish; holds the CYD PCB on 4 printed pins)
+  - [`case/bambu_cyd_desk_base.stl`](case/bambu_cyd_desk_base.stl) — **Part 2: Sculpted Desk Console Body** (prints upright flat on `Z = 0`; zero supports)
   - [`case/bambu_cyd_stand_assembly.stl`](case/bambu_cyd_stand_assembly.stl) — Assembled 3D preview only *(do not print this file)*
-  - [`case/bambu_cyd_desk_stand.scad`](case/bambu_cyd_desk_stand.scad) — Parametric OpenSCAD source (adjust `tilt_angle`, `boss_id` for M3 heat-set inserts, etc.)
-- **Recommended Bambu Studio Settings:** `0.20 mm` layer height, `3` wall loops, `15%` gyroid infill, **Supports: OFF**, PLA/PETG (~40 g total). Hardware: 4× M3×6 screws (PCB to bezel) + 2× M3×6 countersunk screws (side bezel locks) + optional 4× 10 mm stick-on rubber feet.
+  - [`case/bambu_cyd_desk_stand.scad`](case/bambu_cyd_desk_stand.scad) — Parametric OpenSCAD source
+- **Recommended Bambu Studio Settings:** `0.20 mm` layer height, `3` wall loops, `15%` gyroid infill, **Supports: OFF**, PLA or PETG (~45 g total).
 
 ---
 
