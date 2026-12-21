@@ -145,14 +145,13 @@ A sculpted, **100% hardware-free & support-free** 2-piece angled desk console si
 ![Under-Monitor Desk Stand 4-View Preview](case/preview_4view.png)
 
 - **Zero Extra Parts Required:** **No screws, no heat-set inserts, no glue, and no rubber feet required.** Your CYD board drops onto 4 integrated printed alignment pins (`78 × 42 mm`), built-in internal backing ribs gently clamp the PCB against the standoffs, and the flush front bezel clicks into the sculpted body with 4 low-stress compliant snap latches (plus a discreet bottom fingernail pry-notch for easy opening).
-- **Sculpted Consumer-Grade Silhouette:** Compact `97.8 × 58.0 × 60.2 mm` lightweight shell (`2.6 mm` walls + open lightweighting floor window) with smooth rounded corners (`R = 5.5 mm`), a crisp `45°` desk shadow-gap chamfer, a **100% flush recessed front faceplate**, minimalist vertical rear cooling/RGB-glow vents, a wide `38 × 14 mm` tilted right-side USB-C/Micro-USB/MicroSD port window, and a discreet rear desk cable arch.
-- **Ergonomic Under-Monitor Angle:** `58°` screen pitch (`32°` reclined) with a stable `58 mm` perimeter desk foot.
-- **Files (print the 2 print-ready STLs directly — no rotation or supports needed!):**
-  - [`case/bambu_cyd_front_bezel.stl`](case/bambu_cyd_front_bezel.stl) — **Part 1: Flush Front Bezel** (`7.4 cm³`; prints flat face-down on `Z = 0` for a textured PEI finish; holds the CYD PCB snugly on 4× `2.95 mm` tapered pins)
-  - [`case/bambu_cyd_desk_base.stl`](case/bambu_cyd_desk_base.stl) — **Part 2: Lightweight Console Body** (`50.2 cm³`; prints upright flat on `Z = 0`; zero supports)
-  - [`case/bambu_cyd_stand_assembly.stl`](case/bambu_cyd_stand_assembly.stl) — Assembled 3D preview only *(do not print this file)*
+- **Sculpted Consumer-Grade Silhouette:** Compact `97.0 × 54.0 × 61.4 mm` lightweight shell (`2.2 mm` walls + 3 peaked lightweighting floor cutouts) with smooth rounded corners (`R = 5.2 mm`), a **100% flush recessed front faceplate**, minimalist vertical rear cooling/RGB-glow vents, a wide tilted right-side USB-C/Micro-USB/MicroSD port window, and a discreet rear cable exit.
+- **True Zero-Support Print Orientation (Verified 0 Steep Overhangs):**
+  - [`case/bambu_cyd_front_bezel.stl`](case/bambu_cyd_front_bezel.stl) — **Part 1: Flush Front Bezel** (`7.4 cm³`; prints flat face-down on `Z = 0`, max overhang `42.5°`; holds the CYD PCB snugly on 4× `2.95 mm` tapered pins)
+  - [`case/bambu_cyd_desk_base.stl`](case/bambu_cyd_desk_base.stl) — **Part 2: Lightweight Console Body** (`52.0 cm³`; pre-oriented **flat on its `80°` rear wall at `Z = 0`**, max overhang `45.9°` — **no supports needed!**)
+  - [`case/bambu_cyd_stand_assembly.stl`](case/bambu_cyd_stand_assembly.stl) — Assembled upright 3D preview only *(do not print this file)*
   - [`case/bambu_cyd_desk_stand.scad`](case/bambu_cyd_desk_stand.scad) — Parametric OpenSCAD source (includes automated `collision_check` & `snap_engagement_check` modes)
-- **Recommended Bambu Studio Settings:** `0.20 mm` layer height, `2–3` wall loops, `12–15%` gyroid infill, **Supports: OFF**, PLA or PETG (~35 g total).
+- **Recommended Bambu Studio Settings:** `0.20 mm` layer height, `2–3` wall loops, `12–15%` gyroid infill, **Supports: OFF**, PLA or PETG (~35 g total). Do not re-orient the two print STLs — they are already placed on their optimal zero-support faces!
 
 ---
 
