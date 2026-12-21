@@ -140,18 +140,18 @@ esptool --chip esp32 --baud 460800 write-flash --flash-mode dio \
 
 ## 3D-Printable Under-Monitor Desk Stand (`case/`)
 
-A sculpted, **100% hardware-free & support-free** 2-piece angled desk console sized for the **Heemol / ESP32-2432S028R (2.8" 2-USB CYD)** is included in [`case/`](case/):
+A polished **Bambu X1/P1-inspired, 100% hardware-free & support-free** 2-piece angled desk console sized for the **Heemol / ESP32-2432S028R (2.8" 2-USB CYD)** is included in [`case/`](case/):
 
 ![Under-Monitor Desk Stand 4-View Preview](case/preview_4view.png)
 
-- **Zero Extra Parts Required:** **No screws, no heat-set inserts, no glue, and no rubber feet required.** Your CYD board drops onto 4 integrated printed alignment pins (`78 × 42 mm`), built-in internal backing ribs gently clamp the PCB against the standoffs, and the flush front bezel clicks into the sculpted body with 4 low-stress compliant snap latches (plus a discreet bottom fingernail pry-notch for easy opening).
-- **Sculpted Consumer-Grade Silhouette:** Compact `97.0 × 54.0 × 61.4 mm` lightweight shell (`2.2 mm` walls + 3 peaked lightweighting floor cutouts) with smooth rounded corners (`R = 5.2 mm`), a **100% flush recessed front faceplate**, minimalist vertical rear cooling/RGB-glow vents, a wide tilted right-side USB-C/Micro-USB/MicroSD port window, and a discreet rear cable exit.
-- **True Zero-Support Print Orientation (Verified 0 Steep Overhangs):**
+- **Zero Extra Parts Required:** **No screws, no heat-set inserts, no glue, and no rubber feet required.** Your CYD board drops onto 4 integrated printed alignment pins (`78 × 42 mm`, snug `2.95 mm` tapered fit), built-in vertical backing columns gently clamp the PCB against the standoffs, and the pure minimalist flush front bezel clicks into the body with 4 positive-click compliant snap latches (plus a discreet bottom fingernail pry-notch for easy opening).
+- **Bambu-Style Chamfered Tech Console (v4.0):** Compact `98.0 × 54.0 × 61.9 mm` shell (`2.2 mm` walls + completely solid `1.8 mm` closed desk floor) featuring continuous `45°` beveled perimeter chamfers (front bezel rim, top crest, rear build-plate chamfer, and bottom desk shadow-gap), smooth `R = 5.4 mm` rounded corners, a **100% clean flush front faceplate**, a chamfered right-side USB-C / Micro-USB / MicroSD IO recess aligned to the `58°` PCB plane (clears chunky `14 × 9 mm` USB-C plug boots), a 7-slot vertical rear cooling & RGB-LED glow louver grill, and a discreet centered rear cable exit slot.
+- **True Zero-Support Print Orientation (Verified 0 Printable Overhangs > 46°):**
   - [`case/bambu_cyd_front_bezel.stl`](case/bambu_cyd_front_bezel.stl) — **Part 1: Flush Front Bezel** (`7.4 cm³`; prints flat face-down on `Z = 0`, max overhang `42.5°`; holds the CYD PCB snugly on 4× `2.95 mm` tapered pins)
-  - [`case/bambu_cyd_desk_base.stl`](case/bambu_cyd_desk_base.stl) — **Part 2: Lightweight Console Body** (`52.0 cm³`; pre-oriented **flat on its `80°` rear wall at `Z = 0`**, max overhang `45.9°` — **no supports needed!**)
+  - [`case/bambu_cyd_desk_base.stl`](case/bambu_cyd_desk_base.stl) — **Part 2: Chamfered Console Body** (`54.0 cm³`; pre-oriented **flat on its `80°` rear wall at `Z = 0`**, max overhang `45.95°` — **no supports needed!**)
   - [`case/bambu_cyd_stand_assembly.stl`](case/bambu_cyd_stand_assembly.stl) — Assembled upright 3D preview only *(do not print this file)*
   - [`case/bambu_cyd_desk_stand.scad`](case/bambu_cyd_desk_stand.scad) — Parametric OpenSCAD source (includes automated `collision_check` & `snap_engagement_check` modes)
-- **Recommended Bambu Studio Settings:** `0.20 mm` layer height, `2–3` wall loops, `12–15%` gyroid infill, **Supports: OFF**, PLA or PETG (~35 g total). Do not re-orient the two print STLs — they are already placed on their optimal zero-support faces!
+- **Recommended Bambu Studio Settings:** `0.20 mm` layer height, `2–3` wall loops, `12–15%` gyroid infill, **Supports: OFF**, PLA or PETG (~36 g total). Do not re-orient the two print STLs — they are already placed on their optimal zero-support faces!
 
 ---
 
