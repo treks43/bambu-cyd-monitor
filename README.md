@@ -144,14 +144,15 @@ A custom, **zero-support** 2-piece angled desk stand sized for the **Heemol / ES
 
 ![Under-Monitor Desk Stand 4-View Preview](case/preview_4view.png)
 
-- **Ergonomic Under-Monitor Profile:** `93.9 × 68.0 × 52.1 mm` (~5.2 cm tall) with a **`58°` screen pitch** (`32°` reclined) so it sits right below your monitor at a comfortable glance angle.
-- **No-Tip Weighted Footprint:** Deep `68 mm` base with **4× Ø10 mm recessed rubber-foot pockets** so tapping the resistive touchscreen won't slide or tip the stand.
-- **Complete Port & Cooling Access:** Chamfered front bezel (`59.6 × 44.4 mm`), 4× M3 PCB standoffs on the exact `78 × 42 mm` hole grid, right-side USB-C + Micro-USB + MicroSD cutout, rear cable exit tunnel, and a vented backplate that also lets the onboard RGB status LED cast a subtle ambient glow behind the stand.
-- **Files:**
-  - [`case/bambu_cyd_stand_shell.stl`](case/bambu_cyd_stand_shell.stl) — Main body (pre-oriented flat on front bezel for textured PEI finish, **no supports**)
-  - [`case/bambu_cyd_stand_backplate.stl`](case/bambu_cyd_stand_backplate.stl) — Vented rear cover (**no supports**)
-  - [`case/bambu_cyd_desk_stand.scad`](case/bambu_cyd_desk_stand.scad) — Fully parametric OpenSCAD source (adjust `tilt_angle`, `boss_id` for M3 heat-set inserts, etc.)
-- **Recommended Bambu Studio Settings:** `0.20 mm` layer height, `3` wall loops, `15%` gyroid infill, **Supports: OFF**, PLA/PETG (~35 g total). Hardware: 4× M3×6/8 screws (PCB) + 2× M3×8 countersunk screws (backplate).
+- **Ergonomic Under-Monitor Profile:** `98.0 × 72.0 × 60.1 mm` (~6.0 cm tall) with a **`58°` screen pitch** (`32°` reclined) so it sits right below your monitor at a comfortable downward glance angle.
+- **No-Tip Weighted Footprint:** Solid `4 mm` thick, `72 mm` deep desk base with **4× Ø10 mm recessed rubber-foot pockets** so tapping the resistive touchscreen won't slide or tip the stand.
+- **Truly Support-Free FDM Geometry:** Zero floating regions and all overhangs ≤ 45° — vertical cooling/RGB-LED ambient glow slots, 45° peaked rear cable arch, 45°-roofed right-side USB-C + Micro-USB + MicroSD cutout, teardrop side M3 locking screw holes, and vertical 90° M3 PCB standoffs on the flat front bezel.
+- **Files (print the 2 print-ready STLs directly — no rotation or supports needed!):**
+  - [`case/bambu_cyd_front_bezel.stl`](case/bambu_cyd_front_bezel.stl) — **Part 1: Front Bezel** (prints flat face-down on `Z = 0` for a textured PEI front finish; holds the CYD PCB with 4× M3×6 screws)
+  - [`case/bambu_cyd_desk_base.stl`](case/bambu_cyd_desk_base.stl) — **Part 2: Angled Desk Base** (prints upright flat on its desk floor `Z = 0`; zero supports)
+  - [`case/bambu_cyd_stand_assembly.stl`](case/bambu_cyd_stand_assembly.stl) — Assembled 3D preview only *(do not print this file)*
+  - [`case/bambu_cyd_desk_stand.scad`](case/bambu_cyd_desk_stand.scad) — Parametric OpenSCAD source (adjust `tilt_angle`, `boss_id` for M3 heat-set inserts, etc.)
+- **Recommended Bambu Studio Settings:** `0.20 mm` layer height, `3` wall loops, `15%` gyroid infill, **Supports: OFF**, PLA/PETG (~40 g total). Hardware: 4× M3×6 screws (PCB to bezel) + 2× M3×6 countersunk screws (side bezel locks) + optional 4× 10 mm stick-on rubber feet.
 
 ---
 
